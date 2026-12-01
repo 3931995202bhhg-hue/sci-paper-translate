@@ -1,0 +1,7 @@
+Phase transitions in two-dimensional systems are governed by the interplay between thermal fluctuations and the topology of the order parameter. Below the critical temperature of 3.2 K, the correlation length diverges and the system develops quasi-long-range order [12].
+
+We measure the specific heat and extract the entropy of the low-temperature phase using a high-resolution calorimeter.
+
+The transition is not accompanied by a latent heat, which indicates a continuous transition rather than a first-order one.
+
+Our results show that the stiffness of the phase field, rather than the vortex density, controls the transition temperature.
