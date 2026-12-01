@@ -1,0 +1,40 @@
+{
+  "batch": 0,
+  "example": true,
+  "note": "示例译文，仅用于 selftest 演示管线；不是正式案例结果，也未针对任何真实论文。",
+  "items": [
+    {
+      "pid": "p0001",
+      "tgt": "二维体系中的相变由热涨落与序参量拓扑之间的相互作用所决定。在 3.2 K 的临界温度以下，关联长度发散，体系形成准长程有序 [12]。",
+      "terms": {
+        "phase transition": "相变",
+        "order parameter": "序参量",
+        "critical temperature": "临界温度",
+        "correlation length": "关联长度"
+      },
+      "rationale": "术语按 glossary 锁定；quasi-long-range order 译为「准长程有序」，数字与引用原样保留。",
+      "uncertain": false
+    },
+    {
+      "pid": "p0002",
+      "tgt": "我们测量比热，并使用高分辨率量热计提取低温相的熵。",
+      "terms": {"specific heat": "比热", "entropy": "熵"},
+      "rationale": "calorimeter 译为「量热计」，仪器名按通用译法。",
+      "uncertain": false
+    },
+    {
+      "pid": "p0003",
+      "tgt": "该相变不伴随潜热，这表明它是连续相变，而非一阶相变。",
+      "terms": {},
+      "rationale": "原文 not 为否定，译文用「不伴随」显式保留；rather than 译为「而非」保留对比关系。",
+      "uncertain": false
+    },
+    {
+      "pid": "p0004",
+      "tgt": "结果表明，控制相变温度的是相场的刚度，而非涡旋密度。",
+      "terms": {},
+      "rationale": "rather than 的对比焦点在句尾，中文调整为「是……而非……」以保持焦点一致。",
+      "uncertain": false
+    }
+  ]
+}
