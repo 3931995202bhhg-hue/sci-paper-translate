@@ -1,0 +1,101 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "sci-paper-translate result.json",
+  "type": "object",
+  "required": ["case_id", "status", "summary", "source", "translation", "outputs",
+               "evidence", "qa", "output_contract", "unresolved", "sources", "change_record"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "status": {"enum": ["success", "partial", "failed"]},
+    "summary": {"type": "string"},
+    "source": {
+      "type": "object",
+      "properties": {
+        "file": {"type": ["string", "null"]},
+        "pages": {"type": ["integer", "null"]},
+        "columns": {"type": ["integer", "null"]},
+        "engine": {"type": ["string", "null"]},
+        "chars": {"type": ["integer", "null"]},
+        "pages_without_text": {"type": "array", "items": {"type": "integer"}}
+      }
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "paragraphs_total": {"type": "integer"},
+        "translatable": {"type": "integer"},
+        "translated": {"type": "integer"},
+        "coverage": {"type": "number", "minimum": 0, "maximum": 1},
+        "glossary_locked": {"type": "integer"},
+        "glossary_rows": {"type": "integer"}
+      }
+    },
+    "outputs": {"type": "array", "items": {"type": "string"}},
+    "preview": {
+      "type": "object",
+      "properties": {
+        "pdf": {"type": ["string", "null"]},
+        "pngs": {"type": "array", "items": {"type": "string"}},
+        "engine": {"type": ["string", "null"]},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pid", "page", "col"],
+        "properties": {
+          "pid": {"type": "string"},
+          "page": {"type": "integer"},
+          "col": {"type": "integer"},
+          "bbox": {"type": "array", "items": {"type": "number"}},
+          "section": {"type": "string"},
+          "continued": {"type": "boolean"}
+        }
+      }
+    },
+    "qa": {
+      "type": "object",
+      "properties": {
+        "passed": {"type": "boolean"},
+        "failed_gates": {"type": "array", "items": {"type": "string"}},
+        "violation_count": {"type": "integer"},
+        "gates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "gate": {"type": "string"},
+              "passed": {"type": "boolean"},
+              "detail": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "output_contract": {
+      "type": "object",
+      "properties": {
+        "declared": {"type": "object"},
+        "filled": {"type": "object"},
+        "missing": {"type": "array", "items": {"type": "string"}},
+        "field_status": {"type": "object"}
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {"type": "string"},
+          "reason": {"type": "string"},
+          "handling": {"type": "string"}
+        }
+      }
+    },
+    "sources": {"type": "array", "items": {"type": "object"}},
+    "environment": {"type": "object"},
+    "change_record": {"type": "array", "items": {"type": "object"}}
+  }
+}
