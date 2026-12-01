@@ -1,0 +1,204 @@
+{
+ "schema": "sci-paper-translate/seed-v1",
+ "domain": "bio",
+ "terms": [
+  {
+   "src": "protein",
+   "tgt": "蛋白质",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "ligand",
+   "tgt": "配体",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "receptor",
+   "tgt": "受体",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "enzyme",
+   "tgt": "酶",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "substrate",
+   "tgt": "底物",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "catalysis",
+   "tgt": "催化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "binding affinity",
+   "tgt": "结合亲和力",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "conformation",
+   "tgt": "构象",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "mutation",
+   "tgt": "突变",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "gene expression",
+   "tgt": "基因表达",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "pathway",
+   "tgt": "通路",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "genome",
+   "tgt": "基因组",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "transcriptome",
+   "tgt": "转录组",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "phenotype",
+   "tgt": "表型",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "genotype",
+   "tgt": "基因型",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "antibody",
+   "tgt": "抗体",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "antigen",
+   "tgt": "抗原",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "assay",
+   "tgt": "测定",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "in vitro",
+   "tgt": "体外",
+   "pos": "adv",
+   "note": "拉丁文，正体"
+  },
+  {
+   "src": "in vivo",
+   "tgt": "体内",
+   "pos": "adv",
+   "note": "拉丁文，正体"
+  },
+  {
+   "src": "homeostasis",
+   "tgt": "稳态",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "apoptosis",
+   "tgt": "细胞凋亡",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "proliferation",
+   "tgt": "增殖",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "differentiation",
+   "tgt": "分化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "metabolism",
+   "tgt": "代谢",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "kinetics",
+   "tgt": "动力学",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "thermodynamics",
+   "tgt": "热力学",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "solvation",
+   "tgt": "溶剂化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "Gibbs free energy",
+   "tgt": "吉布斯自由能",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "enthalpy",
+   "tgt": "焓",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "activation energy",
+   "tgt": "活化能",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "transition state",
+   "tgt": "过渡态",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "stoichiometry",
+   "tgt": "化学计量",
+   "pos": "n",
+   "note": ""
+  }
+ ]
+}
