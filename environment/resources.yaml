@@ -1,0 +1,39 @@
+# Resource entry point for the evaluation image.
+# Declared so the platform can pin the runtime the skill actually needs.
+name: sci-paper-translate
+version: 1.0.0
+runtime:
+  python: ">=3.10"
+entrypoints:
+  main: scripts/pt.py
+  commands:
+    - "python3 scripts/pt.py doctor"
+    - "python3 scripts/pt.py prepare --case /input/case.json --work /app/work"
+    - "python3 scripts/pt.py pack --work /app/work"
+    - "python3 scripts/pt.py check --work /app/work"
+    - "python3 scripts/pt.py bench --work /app/work --out /app/output"
+    - "python3 scripts/pt.py render --work /app/work --out /app/output"
+dependencies:
+  - "pymupdf>=1.23,<2"
+  - "python-docx>=1.1,<2"
+  - "pypdf>=4,<6"
+optional:
+  - name: tesseract-ocr
+    why: OCR fallback for PDFs without a text layer
+  - name: libreoffice-writer
+    why: renders bilingual.docx to PDF/PNG previews (PyMuPDF HTML flow is the fallback)
+io:
+  input: "/input/case.json (+ task.md, paper files)"
+  output: "/app/output/{result.json,bilingual.md,bilingual.html,bilingual.docx,glossary.json,bench.json,quality.md,qa_report.json}"
+resources:
+  glossaries:
+    - resources/glossary_seed_physics.json
+    - resources/glossary_seed_cs.json
+    - resources/glossary_seed_bio.json
+  rules:
+    - resources/style_zh.md
+    - resources/translation_format.md
+limits:
+  text_files_max: 50
+  bytes_per_file_max: 512000
+  bytes_total_max: 2097152
