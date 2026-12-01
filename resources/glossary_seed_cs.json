@@ -1,0 +1,198 @@
+{
+ "schema": "sci-paper-translate/seed-v1",
+ "domain": "cs",
+ "terms": [
+  {
+   "src": "Transformer",
+   "tgt": "Transformer",
+   "pos": "n",
+   "note": "模型架构名，业界惯例保留英文"
+  },
+  {
+   "src": "self-attention",
+   "tgt": "自注意力",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "attention mechanism",
+   "tgt": "注意力机制",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "multi-head attention",
+   "tgt": "多头注意力",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "embedding",
+   "tgt": "嵌入",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "fine-tuning",
+   "tgt": "微调",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "pretraining",
+   "tgt": "预训练",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "gradient descent",
+   "tgt": "梯度下降",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "backpropagation",
+   "tgt": "反向传播",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "loss function",
+   "tgt": "损失函数",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "overfitting",
+   "tgt": "过拟合",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "underfitting",
+   "tgt": "欠拟合",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "generalization",
+   "tgt": "泛化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "benchmark",
+   "tgt": "基准",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "ablation study",
+   "tgt": "消融实验",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "inference",
+   "tgt": "推理",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "tokenization",
+   "tgt": "分词",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "perplexity",
+   "tgt": "困惑度",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "encoder",
+   "tgt": "编码器",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "decoder",
+   "tgt": "解码器",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "residual connection",
+   "tgt": "残差连接",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "layer normalization",
+   "tgt": "层归一化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "batch size",
+   "tgt": "批大小",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "learning rate",
+   "tgt": "学习率",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "dataset",
+   "tgt": "数据集",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "corpus",
+   "tgt": "语料库",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "annotation",
+   "tgt": "标注",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "latency",
+   "tgt": "延迟",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "throughput",
+   "tgt": "吞吐量",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "bottleneck",
+   "tgt": "瓶颈",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "baseline",
+   "tgt": "基线",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "state of the art",
+   "tgt": "当前最优",
+   "pos": "n",
+   "note": ""
+  }
+ ]
+}
