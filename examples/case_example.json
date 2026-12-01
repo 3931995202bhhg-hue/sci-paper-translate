@@ -1,0 +1,12 @@
+{
+  "case_id": "example-001",
+  "paper": "example_paper.txt",
+  "target_language": "zh-CN",
+  "note": "最小示例，仅用于演示接口与产物形态；这不是平台正式案例，译文为示例。",
+  "output_contract": {
+    "bilingual_markdown": "paragraph-aligned bilingual markdown keyed by pid",
+    "glossary": "locked glossary TSV (src, tgt, count, evidence)",
+    "qa_report": "deterministic gate report with per-pid violations",
+    "status": "success | partial | failed"
+  }
+}
