@@ -1,0 +1,246 @@
+{
+ "schema": "sci-paper-translate/seed-v1",
+ "domain": "physics",
+ "terms": [
+  {
+   "src": "Hamiltonian",
+   "tgt": "哈密顿量",
+   "pos": "n",
+   "note": "量子力学"
+  },
+  {
+   "src": "Lagrangian",
+   "tgt": "拉格朗日量",
+   "pos": "n",
+   "note": "分析力学"
+  },
+  {
+   "src": "wavefunction",
+   "tgt": "波函数",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "eigenvalue",
+   "tgt": "本征值",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "eigenstate",
+   "tgt": "本征态",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "eigenvector",
+   "tgt": "本征向量",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "perturbation",
+   "tgt": "微扰",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "entanglement",
+   "tgt": "纠缠",
+   "pos": "n",
+   "note": "量子信息"
+  },
+  {
+   "src": "decoherence",
+   "tgt": "退相干",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "renormalization",
+   "tgt": "重整化",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "phase transition",
+   "tgt": "相变",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "critical temperature",
+   "tgt": "临界温度",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "order parameter",
+   "tgt": "序参量",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "correlation length",
+   "tgt": "关联长度",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "correlation function",
+   "tgt": "关联函数",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "susceptibility",
+   "tgt": "磁化率",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "conductivity",
+   "tgt": "电导率",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "resistivity",
+   "tgt": "电阻率",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "specific heat",
+   "tgt": "比热",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "entropy",
+   "tgt": "熵",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "free energy",
+   "tgt": "自由能",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "partition function",
+   "tgt": "配分函数",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "ground state",
+   "tgt": "基态",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "excited state",
+   "tgt": "激发态",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "spin",
+   "tgt": "自旋",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "lattice",
+   "tgt": "晶格",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "band gap",
+   "tgt": "带隙",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "density of states",
+   "tgt": "态密度",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "Fermi surface",
+   "tgt": "费米面",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "quasiparticle",
+   "tgt": "准粒子",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "symmetry breaking",
+   "tgt": "对称性破缺",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "gauge invariance",
+   "tgt": "规范不变性",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "cross section",
+   "tgt": "截面",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "scattering amplitude",
+   "tgt": "散射振幅",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "coherence length",
+   "tgt": "相干长度",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "hysteresis",
+   "tgt": "迟滞",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "anisotropy",
+   "tgt": "各向异性",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "phonon",
+   "tgt": "声子",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "superconductivity",
+   "tgt": "超导",
+   "pos": "n",
+   "note": ""
+  },
+  {
+   "src": "topological insulator",
+   "tgt": "拓扑绝缘体",
+   "pos": "n",
+   "note": ""
+  }
+ ]
+}
